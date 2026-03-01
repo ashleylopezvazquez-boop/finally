@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi Portafolio - Ashley Lopez</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f4f4;
+    display: flex;
+}
+
+/* COLUMNA IZQUIERDA FIJA */
+.perfil-lateral {
+    width: 350px;
+    height: 100vh;
+    background: #e8f0fe;
+    position: fixed;
+    left: 0;
+    top: 0;
+    padding: 40px 25px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    box-shadow: 4px 0 15px rgba(0,0,0,0.1);
+    z-index: 1000;
+}
+
+.foto-perfil {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #17bebb;
+    margin-bottom: 20px;
+}
+
+.perfil-lateral h1 {
+    text-align: left;
+    font-size: 22px;
+    margin: 10px 0;
+}
+
+.perfil-lateral p {
+    margin: 6px 0;
+    font-size: 15px;
+}
+
+/* ESTILO DEL BOTÓN DE CV */
+.btn-cv {
+    margin-top: 20px;
+    background: #17bebb;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: background 0.3s;
+}
+
+.btn-cv:hover {
+    background: #139a98;
+}
+
+/* CONTENIDO DERECHA */
+.contenido-derecha {
+    margin-left: 350px;
+    width: 100%;
+    padding: 20px;
+}
+
+.section {
+    padding: 40px;
+    max-width: 800px;
+    margin: 40px auto;
+    background: white;
+    border-radius: 15px;
+    display: none;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.active {
+    display: block;
+}
+
+h1 { text-align: center; }
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.card {
+    background: #fafafa;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.menu {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: #17bebb;
+    padding: 15px 20px;
+    border-radius: 40px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    z-index: 1001;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+img {
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+@media (max-width: 768px) {
+    body { flex-direction: column; }
+    .perfil-lateral { width: 100%; height: auto; position: relative; }
+    .contenido-derecha { margin-left: 0; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="perfil-lateral">
+    <img src="perfil.jpg" class="foto-perfil">
+    <h1>Ashley Lopez Vazquez</h1>
+    <p><strong>Estudiante</strong></p>
+    <p> Puebla, México</p>
+    <p> ashleylopezvazquez@gmail.com</p>
+    <p> Instagram: galaxy_sparkle19</p>
+    <p> 221 582 5393</p>
+
+    <a href="CV_Ashley_Lopez.pdf" download class="btn-cv">
+        📄 Download CV
+    </a>
+</div>
+
+<div class="contenido-derecha">
+
+    <div id="about" class="section active">
+        <h2>Mi información personal</h2>
+        <h3>Acerca de mí</h3>
+        <p>
+        Soy una persona responsable pero muy introvertida. Nací en Estados Unidos.
+        Mi familia consiste de 5 integrantes. Siempre he sido muy introvertida,
+        solo tengo pocos amigos y quiero seguir mis estudios y ser Veterinaria.
+        </p>
+
+        <h2>Mis habilidades</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Soy bilingüe</h3>
+                <p>Hablo inglés y español desde los 4 años.</p>
+            </div>
+            <div class="card">
+                <h3>Tocar el clarinete</h3>
+                <p>He tocado el clarinete por 8 años.</p>
+            </div>
+            <div class="card">
+                <h3>Sé dibujar</h3>
+                <p>Dibujo de casi todo.</p>
+            </div>
+        </div>
+
+        <div class="card" style="margin-top:30px;">
+            <h2>RESUMEN</h2>
+            <h3>Educación</h3>
+            <p>• Chester Elementary School</p>
+            <p>• Centro Escolar Profesor Jorge Murad Macluf</p>
+            <p>• Colegio de Bachilleres Plantel 29</p>
+        </div>
+    </div>
+
+    <div id="portfolio" class="section">
+        <h1>Portfolio</h1>
+        <div class="cards">
+            <div class="card">
+                <h3>Dibujo 1</h3>
+                <img src="draw.jpeg"> </div>
+            <div class="card">
+                <h3>Banda de Música</h3>
+                <img src="aca.jpg"> </div>
+            <div class="card">
+                <h3>Dibujo 2</h3>
+                <img src="snake.jpg">
+            </div>
+            <div class="card">
+                <h3>Habilidad Bilingüe</h3>
+                <img src="Hablidiad.png">
+            </div>
+            <div class="card">
+                <h3>Mi gatita</h3>
+                <img src="cat.jpg">
+            </div>
+            <div class="card">
+                <h3>Mi perrito</h3>
+                <img src="dog.jpg">
+            </div>
+        </div>
+    </div>
+
+    <div id="hobby" class="section">
+        <h1>Mis Hobbies</h1>
+        <p style="text-align:center;">
+        Me encantan las actividades artísticas y musicales, son lo que más me hacen feliz y me ayudan a olvidarme del estrés.
+        </p>
+
+        <h2 style="text-align:center;">Mis pasatiempos favoritos</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Estar en la banda de música</h3>
+                <img src="aca.jpg"> </div>
+            <div class="card">
+                <h3>Dibujar</h3>
+                <img src="deer.jpeg"> </div>
+            <div class="card">
+                <h3>Manualidades</h3>
+                <img src="barn.jpeg"> </div>
+        </div>
+    </div>
+
+</div>
+
+<div class="menu">
+    <a onclick="showSection('about')">About</a>
+    <a onclick="showSection('portfolio')">Portfolio</a>
+    <a onclick="showSection('hobby')">Hobby</a>
+</div>
+
+<script>
+function showSection(sectionId) {
+    document.querySelectorAll('.section').forEach(section => {
+        section.classList.remove('active');
+    });
+    document.getElementById(sectionId).classList.add('active');
+    window.scrollTo(0,0);
+}
+</script>
+
+</body>
+</html>
